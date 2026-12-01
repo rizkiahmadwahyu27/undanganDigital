@@ -197,11 +197,45 @@
                         <label class="font-semibold">Foto Wanita (JPG/PNG)</label>
                         <input type="file" name="foto_mempelai_wanita" class="w-full border rounded p-2">
                     </div>
+                    <div class="mb-2">
+                        <label class="font-semibold">Foto Background (JPG/PNG)</label>
+                        <input type="file" name="background" class="w-full border rounded p-2">
+                    </div>
 
                     {{-- GALLERY UPLOAD --}}
                     <div class="mb-2">
                         <label class="font-semibold">Gallery Foto (Bisa pilih banyak)</label>
                         <input type="file" name="gallery[]" class="w-full border rounded p-2" multiple>
+                        <p class="text-sm text-gray-500 mt-1">Tahan tombol Ctrl / Shift untuk memilih banyak foto sekaligus.</p>
+                    </div>
+                    <div class="mb-2">
+                        <label class="font-semibold">foto bunga kiri atas (bisa pilih banyak)</label>
+                        <input type="file" name="bunga_kiri_atas[]" class="w-full border rounded p-2" multiple>
+                        <p class="text-sm text-gray-500 mt-1">Tahan tombol Ctrl / Shift untuk memilih banyak foto sekaligus.</p>
+                    </div>
+                    <div class="mb-2">
+                        <label class="font-semibold">foto bunga kanan atas (bisa pilih banyak)</label>
+                        <input type="file" name="bunga_kanan_atas[]" class="w-full border rounded p-2" multiple>
+                        <p class="text-sm text-gray-500 mt-1">Tahan tombol Ctrl / Shift untuk memilih banyak foto sekaligus.</p>
+                    </div>
+                    <div class="mb-2">
+                        <label class="font-semibold">foto bunga kiri tengah (bisa pilih banyak)</label>
+                        <input type="file" name="bunga_kiri_tengah[]" class="w-full border rounded p-2" multiple>
+                        <p class="text-sm text-gray-500 mt-1">Tahan tombol Ctrl / Shift untuk memilih banyak foto sekaligus.</p>
+                    </div>
+                    <div class="mb-2">
+                        <label class="font-semibold">foto bunga kanan tengah (bisa pilih banyak)</label>
+                        <input type="file" name="bunga_kanan_tengah[]" class="w-full border rounded p-2" multiple>
+                        <p class="text-sm text-gray-500 mt-1">Tahan tombol Ctrl / Shift untuk memilih banyak foto sekaligus.</p>
+                    </div>
+                    <div class="mb-2">
+                        <label class="font-semibold">foto bunga kiri bawah (bisa pilih banyak)</label>
+                        <input type="file" name="bunga_kiri_bawah[]" class="w-full border rounded p-2" multiple>
+                        <p class="text-sm text-gray-500 mt-1">Tahan tombol Ctrl / Shift untuk memilih banyak foto sekaligus.</p>
+                    </div>
+                    <div class="mb-2">
+                        <label class="font-semibold">foto bunga kanan bawah (bisa pilih banyak)</label>
+                        <input type="file" name="bunga_kanan_bawah[]" class="w-full border rounded p-2" multiple>
                         <p class="text-sm text-gray-500 mt-1">Tahan tombol Ctrl / Shift untuk memilih banyak foto sekaligus.</p>
                     </div>
                     {{-- Sountrack --}}

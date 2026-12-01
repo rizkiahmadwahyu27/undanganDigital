@@ -119,13 +119,62 @@ class OrderUndanganController extends Controller
         if ($request->hasFile('foto_mempelai_wanita')) {
             $fotoMempelaiWanita = $request->file('foto_mempelai_wanita')->store('mempelai_wanita', 'public');
         }
-
+        $fotoBackground = $request->hasFile('background') 
+            ? $request->file('background')->store('background', 'public') : null;
         // 🔹 3. GALLERY (tidak hilang, tapi nambah)
         $galleryPaths = $image->gallery ?? [];
 
         if ($request->hasFile('gallery')) {
             foreach ($request->file('gallery') as $file) {
                 $galleryPaths[] = $file->store('gallery', 'public');
+            }
+        }
+
+        $bunga_kiri_atas = $image->bunga_kiri_atas ?? [];
+
+        if ($request->hasFile('bunga_kiri_atas')) {
+            foreach ($request->file('bunga_kiri_atas') as $file) {
+                $bunga_kiri_atas[] = $file->store('bunga_kiri_atas', 'public');
+            }
+        }
+
+        $bunga_kanan_atas = $image->bunga_kanan_atas ?? [];
+
+        if ($request->hasFile('bunga_kanan_atas')) {
+            foreach ($request->file('bunga_kanan_atas') as $file) {
+                $bunga_kanan_atas[] = $file->store('bunga_kanan_atas', 'public');
+            }
+        }
+
+        $bunga_kiri_tengah = $image->bunga_kiri_tengah ?? [];
+
+        if ($request->hasFile('bunga_kiri_tengah')) {
+            foreach ($request->file('bunga_kiri_tengah') as $file) {
+                $bunga_kiri_tengah[] = $file->store('bunga_kiri_tengah', 'public');
+            }
+        }
+
+        $bunga_kanan_tengah = $image->bunga_kanan_tengah ?? [];
+
+        if ($request->hasFile('bunga_kanan_tengah')) {
+            foreach ($request->file('bunga_kanan_tengah') as $file) {
+                $bunga_kanan_tengah[] = $file->store('bunga_kanan_tengah', 'public');
+            }
+        }
+
+        $bunga_kiri_bawah = $image->bunga_kiri_bawah ?? [];
+
+        if ($request->hasFile('bunga_kiri_bawah')) {
+            foreach ($request->file('bunga_kiri_bawah') as $file) {
+                $bunga_kiri_bawah[] = $file->store('bunga_kiri_bawah', 'public');
+            }
+        }
+
+        $bunga_kanan_bawah = $image->bunga_kanan_bawah ?? [];
+
+        if ($request->hasFile('bunga_kanan_bawah')) {
+            foreach ($request->file('bunga_kanan_bawah') as $file) {
+                $bunga_kanan_bawah[] = $file->store('bunga_kanan_bawah', 'public');
             }
         }
 
@@ -177,6 +226,13 @@ class OrderUndanganController extends Controller
             'foto_mempelai_wanita' => $fotoMempelaiWanita,
             'foto_mempelai_pria'   => $fotoMempelaiPria,
             'soundtrack'           => $namaFile,
+            'background'            => $fotoBackground,
+            'bunga_kiri_atas'       => $bunga_kiri_atas,
+            'bunga_kanan_atas'       => $bunga_kanan_atas,
+            'bunga_kiri_tengah'       => $bunga_kiri_tengah,
+            'bunga_kanan_tengah'       => $bunga_kanan_tengah,
+            'bunga_kiri_bawah'       => $bunga_kiri_bawah,
+            'bunga_kanan_bawah'       => $bunga_kanan_bawah,
         ]);
 
         // 🔹 7. UPDATE STORY

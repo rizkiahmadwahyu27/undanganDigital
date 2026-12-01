@@ -47,18 +47,103 @@ class Undangan2DController extends Controller
 
         $fotoMempelaiWanita = $request->hasFile('foto_mempelai_wanita') 
             ? $request->file('foto_mempelai_wanita')->store('mempelai_wanita', 'public') : null;
+        $fotoBackground = $request->hasFile('background') 
+            ? $request->file('background')->store('background', 'public') : null;
 
         $galleryPaths = [];
 
         if($request->hasFile('gallery')) {
 
-        foreach($request->file('gallery') as $file) {
+            foreach($request->file('gallery') as $file) {
 
-        $path = $file->store('gallery', 'public'); // simpan di storage/app/public/gallery
+            $path = $file->store('gallery', 'public'); // simpan di storage/app/public/gallery
 
-        $galleryPaths[] = $path;
+            $galleryPaths[] = $path;
+
+            }
 
         }
+        $bunga_kiri_atas = [];
+
+        if($request->hasFile('bunga_kiri_atas')) {
+
+            foreach($request->file('bunga_kiri_atas') as $file) {
+
+            $path = $file->store('bunga_kiri_atas', 'public'); // simpan di storage/app/public/bunga_kiri_atas
+
+            $bunga_kiri_atas[] = $path;
+
+            }
+
+        }
+
+        $bunga_kanan_atas = [];
+
+        if($request->hasFile('bunga_kanan_atas')) {
+
+            foreach($request->file('bunga_kanan_atas') as $file) {
+
+            $path = $file->store('bunga_kanan_atas', 'public'); // simpan di storage/app/public/bunga_kanan_atas
+
+            $bunga_kanan_atas[] = $path;
+
+            }
+
+        }
+
+        $bunga_kiri_tengah = [];
+
+        if($request->hasFile('bunga_kiri_tengah')) {
+
+            foreach($request->file('bunga_kiri_tengah') as $file) {
+
+            $path = $file->store('bunga_kiri_tengah', 'public'); // simpan di storage/app/public/bunga_kiri_tengah
+
+            $bunga_kiri_tengah[] = $path;
+
+            }
+
+        }
+
+        $bunga_kanan_tengah = [];
+
+        if($request->hasFile('bunga_kanan_tengah')) {
+
+            foreach($request->file('bunga_kanan_tengah') as $file) {
+
+            $path = $file->store('bunga_kanan_tengah', 'public'); // simpan di storage/app/public/bunga_kanan_tengah
+
+            $bunga_kanan_tengah[] = $path;
+
+            }
+
+        }
+
+        $bunga_kiri_bawah = [];
+
+        if($request->hasFile('bunga_kiri_bawah')) {
+
+            foreach($request->file('bunga_kiri_bawah') as $file) {
+
+            $path = $file->store('bunga_kiri_bawah', 'public'); // simpan di storage/app/public/bunga_kiri_bawah
+
+            $bunga_kiri_bawah[] = $path;
+
+            }
+
+        }
+
+        $bunga_kanan_bawah = [];
+
+        if($request->hasFile('bunga_kanan_bawah')) {
+
+            foreach($request->file('bunga_kanan_bawah') as $file) {
+
+            $path = $file->store('bunga_kanan_bawah', 'public'); // simpan di storage/app/public/bunga_kanan_bawah
+
+            $bunga_kanan_bawah[] = $path;
+
+            }
 
         }
 
@@ -115,6 +200,13 @@ class Undangan2DController extends Controller
             'foto_mempelai_wanita' => $fotoMempelaiWanita, // Perbaikan nama variabel
             'foto_mempelai_pria'   => $fotoMempelaiPria,   // Perbaikan nama 
             'soundtrack'           => $namaFile,
+            'background'            => $fotoBackground,
+            'bunga_kiri_atas'       => $bunga_kiri_atas,
+            'bunga_kanan_atas'       => $bunga_kanan_atas,
+            'bunga_kiri_tengah'       => $bunga_kiri_tengah,
+            'bunga_kanan_tengah'       => $bunga_kanan_tengah,
+            'bunga_kiri_bawah'       => $bunga_kiri_bawah,
+            'bunga_kanan_bawah'       => $bunga_kanan_bawah,
         ]);
 
         //stroi
