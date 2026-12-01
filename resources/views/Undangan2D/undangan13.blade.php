@@ -1464,40 +1464,40 @@
                 </div>
                 
                 
-                <div class="absolute top-0 -left-10 muncul w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none z-50"
+                <div class="absolute top-0 -left-10 muncul w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none"
                     style="animation-delay: 4s;">
                     <div class="bunga1 w-full h-full"></div>
                 </div>
 
-                <div class="absolute top-0 -right-10 muncul w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none z-50"
+                <div class="absolute top-0 -right-10 muncul w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none"
                     style="animation-delay: 4s;">
                     <div class="bunga1 w-full h-full scale-x-[-1] rotate-360"></div>
                 </div>
                <!-- Tiang Kanan -->
-                <div class="absolute top-32 -right-16 w-32 h-full md:w-48 md:h-full fade-scroll pointer-events-none z-10"
+                <div class="absolute top-32 -right-16 w-32 h-full md:w-48 md:h-full fade-scroll pointer-events-none"
                     style="animation-delay: 4.2s;">
                     <div class="tiang w-full h-full"></div>
                 </div>
 
                 <!-- Tiang Kiri -->
-                <div class="absolute top-32 -left-16 w-32 h-full md:w-48 md:h-full fade-scroll pointer-events-none z-10"
+                <div class="absolute top-32 -left-16 w-32 h-full md:w-48 md:h-full fade-scroll pointer-events-none"
                     style="animation-delay: 4.2s;">
                     <div class="tiang w-full h-full"></div>
                 </div>
                 <!-- Bunga Kanan -->
-                <div class="absolute bottom-0 left-0 w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none z-50"
+                <div class="absolute bottom-0 left-0 w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none"
                     style="animation-delay: 5.1s;">
                     <div class="bunga2 w-full h-full"></div>
                 </div>
 
                 <!-- Bunga Kiri -->
-                <div class="absolute bottom-0 right-0 w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none z-50"
+                <div class="absolute bottom-0 right-0 w-52 h-52 md:w-80 md:h-80 fade-scroll pointer-events-none"
                     style="animation-delay: 5.1s;">
                     <div class="bunga2 w-full h-full scale-x-[-1] rotate-360"></div>
                 </div>
                 
                 <div class="flex justify-center items-center w-full p-8 h-screen z-50">
-                    <div class="overflow-y-auto max-h-screen min-h-0 w-full max-w-sm">
+                    <div class="overflow-y-auto max-h-screen min-h-0 w-full max-w-sm z-50">
                         <h1 class="text-center text-amber-100 font-script text-5xl fade-scroll mb-4">Our Story</h1>
 
                         {{-- Membatasi foto maksimal 6 saja menggunakan ->take(6) --}}
