@@ -119,8 +119,11 @@ class OrderUndanganController extends Controller
         if ($request->hasFile('foto_mempelai_wanita')) {
             $fotoMempelaiWanita = $request->file('foto_mempelai_wanita')->store('mempelai_wanita', 'public');
         }
-        $fotoBackground = $request->hasFile('background') 
-            ? $request->file('background')->store('background', 'public') : null;
+        $fotoBackground = $image->background;
+        if ($request->hasFile('background')) {
+            $fotoBackground = $request->file('background')->store('background', 'public');
+        }
+
         // 🔹 3. GALLERY (tidak hilang, tapi nambah)
         $galleryPaths = $image->gallery ?? [];
 
